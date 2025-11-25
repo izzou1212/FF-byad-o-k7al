@@ -1,0 +1,79 @@
+ body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            text-align: right;
+        }
+        .header {
+            background-color: #e60000; 
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+        .nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+        .hero {
+            background-color: #ff4d4d;
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+        }
+        .hero h2 {
+            margin-top: 0;
+        }
+        .search-bar {
+            margin-top: 20px;
+        }
+        .search-bar input[type="text"] {
+            padding: 10px;
+            border: none;
+            width: 70%;
+            max-width: 400px;
+            border-radius: 5px 0 0 5px;
+            text-align: right;
+        }
+        .search-bar button {
+            padding: 10px 20px;
+            background-color: #333;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 0 5px 5px 0;
+        }
+        .listings {
+            padding: 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .listing-card {
+            background-color: white;
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        .listing-card h3 {
+            color: #e60000;
+        }
+        .listing-card .reward {
+            font-weight: bold;
+            color: green;
+            margin-top: 10px;
+        }
+        li{
+            font-size: 20px;
+        }
+        strong{color: #0022ff;}
